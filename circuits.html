@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>回路モジュール一覧 | Altair</title>
+  <meta name="description" content="ロボット制御向けに設計した Altair 新世代回路モジュール基板群（モータードライバ / MDD / サーボ / 電磁弁 / 電源基板）の仕様と資料一覧です。">
+  <meta property="og:title" content="回路モジュール一覧 | Altair">
+  <meta property="og:description" content="Altair 新世代回路モジュール 9 基板の仕様・回路資料・GitHub リポジトリをまとめています。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://altairu.github.io/circuits.html">
+  <meta property="og:image" content="https://altairu.github.io/assets/media/circuits/altair-md-v9.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://altairu.github.io/circuits.html">
+  <link rel="icon" href="assets/media/avatar.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a342bfec17ce40089eac033f6f15fe68"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/media/avatar.png" alt="" width="34" height="34">
+        <span>Altair</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="メイン">
+        <ul class="nav-links">
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="index.html#projects">プロジェクト</a></li>
+          <li><a href="circuits.html" aria-current="page">回路モジュール</a></li>
+          <li><a href="index.html#links">外部リンク</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a class="icon-btn" href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer" aria-label="GitHub プロフィール">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+          </a>
+          <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="メニューを開く">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="モバイル">
+    <ul>
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="index.html#projects">プロジェクト</a></li>
+      <li><a href="circuits.html" aria-current="page">回路モジュール</a></li>
+      <li><a href="index.html#links">外部リンク</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <p class="handle-badge">Altair / Hardware</p>
+        <h1>Altair 回路モジュール一覧</h1>
+        <p class="hero-lead">
+          ロボット制御向けに設計した新世代モジュール基板群の主要仕様、詳細資料 (Sken 技術資料)、および GitHub リポジトリをまとめています。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="index.html">トップへ戻る</a>
+          <a class="btn btn-secondary" href="https://altairu.github.io/sken_training_materials/" target="_blank" rel="noopener noreferrer">Sken 技術資料を開く</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-subtle" id="modules">
+      <div class="container">
+        <div class="section-head">
+          <h2>新モジュール基板</h2>
+          <p>種別ボタンで表示する基板を絞り込めます。各カードのボタンから詳細ドキュメントとリポジトリへ移動できます。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="回路モジュールの種別絞り込み">
+          <button type="button" class="filter-btn" data-filter-btn="all" aria-pressed="true">すべて</button>
+          <button type="button" class="filter-btn" data-filter-btn="md" aria-pressed="false">Motor Driver</button>
+          <button type="button" class="filter-btn" data-filter-btn="mdd" aria-pressed="false">MDD</button>
+          <button type="button" class="filter-btn" data-filter-btn="servo" aria-pressed="false">Servo</button>
+          <button type="button" class="filter-btn" data-filter-btn="solenoid" aria-pressed="false">Solenoid</button>
+          <button type="button" class="filter-btn" data-filter-btn="power" aria-pressed="false">Power</button>
+          <span class="filter-count" data-filter-count aria-live="polite">9 件表示中</span>
+        </div>
+
+        <div class="project-grid">
+          <!--
+            回路モジュール追加テンプレート:
+            data-category の値: md / mdd / servo / solenoid / power
+
+            <article class="project-card circuit-card" data-project-card data-category="md">
+              <img src="assets/media/circuits/FILE.webp" alt="MODULE_NAME 基板" width="960" height="600" loading="lazy">
+              <header>
+                <span class="category-pill">Motor Driver</span>
+                <h3><a href="DOCS_URL" target="_blank" rel="noopener noreferrer">MODULE_NAME</a></h3>
+              </header>
+              <p>基板の概要を 1 から 2 行で記載します。</p>
+              <dl class="spec-list">
+                <div><dt>項目</dt><dd>値</dd></div>
+              </dl>
+              <footer>
+                <a class="btn btn-primary btn-sm" href="DOCS_URL" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（MODULE_NAME）</span></a>
+                <a class="btn btn-secondary btn-sm" href="REPO_URL" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（MODULE_NAME のリポジトリ）</span></a>
+              </footer>
+            </article>
+          -->
+
+          <article class="project-card circuit-card" data-project-card data-category="md">
+            <img src="assets/media/circuits/altair-md-v9.webp" alt="AltairMD_V9 基板" width="960" height="540" loading="lazy">
+            <header>
+              <span class="category-pill">Motor Driver</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V9/AltairMD_V9/" target="_blank" rel="noopener noreferrer">AltairMD_V9</a></h3>
+            </header>
+            <p>AOD4184A MOSFET と EG2104 ゲートドライバを採用した小型・高出力の H ブリッジモータードライバです。PWM と DIR 信号で 12V–30V 系のモーターを駆動できます。</p>
+            <dl class="spec-list">
+              <div><dt>パワー素子</dt><dd>AOD4184A + EG2104</dd></div>
+              <div><dt>駆動電圧</dt><dd>DC 12V–30V (推奨)</dd></div>
+              <div><dt>出力電流</dt><dd>連続 5A–10A (自然空冷)</dd></div>
+              <div><dt>制御入力</dt><dd>PWM / DIR (3.3V・5V)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V9/AltairMD_V9/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（AltairMD_V9）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/AltairMD_V9" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（AltairMD_V9 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="md">
+            <img src="assets/media/circuits/altair-md-v8.webp" alt="AltairMD_V8 基板" width="960" height="540" loading="lazy">
+            <header>
+              <span class="category-pill">Motor Driver</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V8/AltairMD_V8/" target="_blank" rel="noopener noreferrer">AltairMD_V8</a></h3>
+            </header>
+            <p>車載グレードのフルブリッジドライバ VNH5019A-E とデジタルアイソレータ ADuM121N を搭載した完全絶縁 DC モータードライバです。電流センシングと保護機能を備えています。</p>
+            <dl class="spec-list">
+              <div><dt>パワー素子</dt><dd>VNH5019A-E</dd></div>
+              <div><dt>駆動電圧</dt><dd>DC 5.5V–24V</dd></div>
+              <div><dt>出力電流</dt><dd>連続 12A / 瞬時 30A</dd></div>
+              <div><dt>制御入力</dt><dd>PWM1・PWM2・SD (絶縁)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V8/AltairMD_V8/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（AltairMD_V8）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/ALTAIR_MD_V8" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（AltairMD_V8 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="mdd">
+            <img src="assets/media/circuits/altair-mdd-v3-1.webp" alt="ALTAIR_MDD_V3.1 基板レイアウト" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill teal">MDD</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_MDD_V3.1/ALTAIR_MDD_V3.1/" target="_blank" rel="noopener noreferrer">ALTAIR_MDD_V3.1</a></h3>
+            </header>
+            <p>STM32F446 搭載の 4ch DC モーター制御モジュール MDD の改訂版です。CAN トランシーバ刷新により最大 8 Mbps の CAN FD に対応し、リセットスイッチも改良しています。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>MD 制御 4ch</dd></div>
+              <div><dt>入力 / I/F</dt><dd>Enc 4ch / Limit SW 4ch / UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (CAN FD 8 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_MDD_V3.1/ALTAIR_MDD_V3.1/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（ALTAIR_MDD_V3.1）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/Altair_MDD_V3.1" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（ALTAIR_MDD_V3.1 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="mdd">
+            <img src="assets/media/circuits/altair-mdd-v3.webp" alt="ALTAIR_MDD_V3 基板レイアウト" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill teal">MDD</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_MDD_V3/ALTAIR_MDD_V3/" target="_blank" rel="noopener noreferrer">ALTAIR_MDD_V3</a></h3>
+            </header>
+            <p>STM32F446 を搭載した 4ch DC モーター制御モジュールです。モータードライバ制御出力 4ch に加え、エンコーダ入力 4ch とリミットスイッチ入力 4ch を備えています。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>MD 制御 4ch</dd></div>
+              <div><dt>入力 / I/F</dt><dd>Enc 4ch / Limit SW 4ch / UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (1 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_MDD_V3/ALTAIR_MDD_V3/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（ALTAIR_MDD_V3）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/ALTAIR_MDD_V3" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（ALTAIR_MDD_V3 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="servo">
+            <img src="assets/media/circuits/altair-servo-v6-1.webp" alt="ALTAIR_SERVO_MODULE_V6.1 基板レイアウト" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill">Servo</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_SERVO_MODULE_V6.1/ALTAIR_SERVO_MODULE_V6.1/" target="_blank" rel="noopener noreferrer">ALTAIR_SERVO_MODULE_V6.1</a></h3>
+            </header>
+            <p>6ch サーボモーター制御モジュールの改訂版です。CAN トランシーバを CAN FD 対応品 (最大 8 Mbps) へ変更し、リセットスイッチも改良しています。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>サーボ PWM 6ch</dd></div>
+              <div><dt>入力 / I/F</dt><dd>UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (CAN FD 8 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_SERVO_MODULE_V6.1/ALTAIR_SERVO_MODULE_V6.1/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（ALTAIR_SERVO_MODULE_V6.1）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/ALTAIR_SERVO_MODULE_V6.1" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（ALTAIR_SERVO_MODULE_V6.1 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="servo">
+            <img src="assets/media/circuits/altair-servo-v6.webp" alt="ALTAIR_SERVO_MODULE_V6 基板レイアウト" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill">Servo</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_SERVO_MODULE_V6/ALTAIR_SERVO_MODULE_V6/" target="_blank" rel="noopener noreferrer">ALTAIR_SERVO_MODULE_V6</a></h3>
+            </header>
+            <p>STM32F446 を搭載し、CAN 通信で最大 6ch のサーボモーターを制御するモジュール基板です。フォトカプラによる信号絶縁と 8V サーボ電源ラインを備えています。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>サーボ PWM 6ch</dd></div>
+              <div><dt>入力 / I/F</dt><dd>UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (1 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/ALTAIR_SERVO_MODULE_V6/ALTAIR_SERVO_MODULE_V6/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（ALTAIR_SERVO_MODULE_V6）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/ALTAIR_SERVO_MODULE_V6" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（ALTAIR_SERVO_MODULE_V6 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="solenoid">
+            <img src="assets/media/circuits/altair-solenoid-v1-1.webp" alt="Altair_solenoid_valve_V1.1 基板レイアウト" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill teal">Solenoid</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_solenoid_valve_V1.1/Altair_solenoid_valve_V1.1/" target="_blank" rel="noopener noreferrer">Altair_solenoid_valve_V1.1</a></h3>
+            </header>
+            <p>最大 12ch の電磁弁を独立制御するモジュールの改訂版です。CAN トランシーバを CAN FD 対応品 (最大 8 Mbps) へ変更し、リセットスイッチも改良しています。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>電磁弁 12ch (ON/OFF)</dd></div>
+              <div><dt>入力 / I/F</dt><dd>UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (CAN FD 8 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_solenoid_valve_V1.1/Altair_solenoid_valve_V1.1/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（Altair_solenoid_valve_V1.1）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/Altair_solenoid_valve_V1.1" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（Altair_solenoid_valve_V1.1 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="solenoid">
+            <img src="assets/media/circuits/altair-solenoid-v1.webp" alt="Altair_solenoid_valve_V1 基板" width="960" height="540" loading="lazy">
+            <header>
+              <span class="category-pill teal">Solenoid</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_solenoid_valve_V1/Altair_solenoid_valve_V1/" target="_blank" rel="noopener noreferrer">Altair_solenoid_valve_V1</a></h3>
+            </header>
+            <p>STM32F446 と CAN 通信を用いて、エアシリンダや人工筋肉向けの電磁弁を最大 12ch 独立 ON/OFF 制御するモジュール基板です。</p>
+            <dl class="spec-list">
+              <div><dt>MCU</dt><dd>STM32F446</dd></div>
+              <div><dt>出力</dt><dd>電磁弁 12ch (ON/OFF)</dd></div>
+              <div><dt>入力 / I/F</dt><dd>UART 2ch</dd></div>
+              <div><dt>通信</dt><dd>CAN1・CAN2 (1 Mbps)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_solenoid_valve_V1/Altair_solenoid_valve_V1/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（Altair_solenoid_valve_V1）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/Altair_solenoid_valve_V1" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（Altair_solenoid_valve_V1 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="power">
+            <img src="assets/media/circuits/altair-power-v2.webp" alt="Altair_PowerCircuit_V2 基板" width="960" height="600" loading="lazy">
+            <header>
+              <span class="category-pill">Power</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_PowerCircuit_V2/Altair_PowerCircuit_V2/" target="_blank" rel="noopener noreferrer">Altair_PowerCircuit_V2</a></h3>
+            </header>
+            <p>サンケン電気 SI-8050Y を採用した DC 24V から DC 5V (最大 8A / 40W) を生成する非絶縁降圧電源基板です。100μH コイルの 2 並列構成で発熱とリップルを抑えています。</p>
+            <dl class="spec-list">
+              <div><dt>電源 IC</dt><dd>SI-8050Y (130 kHz)</dd></div>
+              <div><dt>入力電圧</dt><dd>DC 24V (8V–43V)</dd></div>
+              <div><dt>出力</dt><dd>DC 5.0V / 最大 8.0A</dd></div>
+              <div><dt>外形</dt><dd>100mm × 60mm</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/Altair_PowerCircuit_V2/Altair_PowerCircuit_V2/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（Altair_PowerCircuit_V2）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/Altair_PowerCircuit_V2" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（Altair_PowerCircuit_V2 のリポジトリ）</span></a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Altair</p>
+      <ul class="footer-links">
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="index.html#projects">プロジェクト</a></li>
+        <li><a href="circuits.html">回路モジュール</a></li>
+        <li><a href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://x.com/Flying___eagle" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://note.com/altair_123" target="_blank" rel="noopener noreferrer">note</a></li>
+        <li><a href="https://qiita.com/_Altair_" target="_blank" rel="noopener noreferrer">Qiita</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

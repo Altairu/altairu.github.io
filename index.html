@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Altair | ポートフォリオ / プロジェクト一覧</title>
+  <meta name="description" content="Altair のポートフォリオと主要プロジェクト一覧サイトです。ロボティクス、回路設計、組み込み、Rust 製ツール開発、技術教材へのリンクをまとめています。">
+  <meta property="og:title" content="Altair | ポートフォリオ / プロジェクト一覧">
+  <meta property="og:description" content="ロボティクス・回路設計・組み込み・Rust ツール開発・技術教材をまとめた Altair のポートフォリオサイト。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://altairu.github.io/">
+  <meta property="og:image" content="https://altairu.github.io/assets/media/avatar.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://altairu.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Altair",
+        "url": "https://altairu.github.io/"
+      },
+      {
+        "@type": "Person",
+        "name": "Altair",
+        "url": "https://altairu.github.io/",
+        "sameAs": [
+          "https://github.com/Altairu",
+          "https://x.com/Flying___eagle",
+          "https://note.com/altair_123",
+          "https://qiita.com/_Altair_"
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="assets/media/avatar.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a342bfec17ce40089eac033f6f15fe68"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/media/avatar.png" alt="" width="34" height="34">
+        <span>Altair</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="メイン">
+        <ul class="nav-links">
+          <li><a href="#projects">プロジェクト</a></li>
+          <li><a href="circuits.html">回路モジュール</a></li>
+          <li><a href="#links">外部リンク</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a class="icon-btn" href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer" aria-label="GitHub プロフィール">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+          </a>
+          <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="メニューを開く">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="モバイル">
+    <ul>
+      <li><a href="#projects">プロジェクト</a></li>
+      <li><a href="circuits.html">回路モジュール</a></li>
+      <li><a href="#links">外部リンク</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ヒーロー / 自己紹介セクション -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="handle-badge">altairu.github.io</p>
+          <h1>Altair</h1>
+          <p class="hero-lead">
+            ロボット制御、回路設計、組み込み、自作ツールや技術資料のまとめサイトです。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">プロジェクトを見る</a>
+            <a class="btn btn-secondary" href="circuits.html">回路モジュールを見る</a>
+            <a class="btn btn-secondary" href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer">GitHub を見る</a>
+          </div>
+          <p class="hero-specs">
+            <span>Robotics / Control</span>
+            <span>/</span>
+            <span>Circuit &amp; PCB</span>
+            <span>/</span>
+            <span>Embedded</span>
+            <span>/</span>
+            <span>Rust / Tauri</span>
+          </p>
+        </div>
+
+        <aside class="window-frame" aria-label="プロフィールと外部リンク">
+          <div class="window-bar">
+            <span>Profile &amp; Links</span>
+            <span>GitHub Pages</span>
+          </div>
+          <div class="profile-panel">
+            <div class="profile-head">
+              <img class="profile-avatar" src="assets/media/avatar.png" alt="Altair のアイコン" width="64" height="64">
+              <div>
+                <p class="profile-name">Altair</p>
+                <p class="profile-role">ロボティクス / 回路設計 / 組み込み / ツール開発</p>
+              </div>
+            </div>
+
+            <ul class="quick-links">
+              <li>
+                <a href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer">
+                  <span>GitHub</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://x.com/Flying___eagle" target="_blank" rel="noopener noreferrer">
+                  <span>X</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://note.com/altair_123" target="_blank" rel="noopener noreferrer">
+                  <span>note</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </li>
+              <li>
+                <a href="https://qiita.com/_Altair_" target="_blank" rel="noopener noreferrer">
+                  <span>Qiita</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- プロジェクト一覧セクション -->
+    <section class="section section-subtle" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <h2>主要プロジェクト</h2>
+          <p>GitHub Pages で公開しているサイトや、GitHub 上で開発している主要なリポジトリの一覧です。カテゴリで絞り込めます。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="プロジェクトのカテゴリ絞り込み">
+          <button type="button" class="filter-btn" data-filter-btn="all" aria-pressed="true">すべて</button>
+          <button type="button" class="filter-btn" data-filter-btn="cad-cam" aria-pressed="false">CAD / CAM</button>
+          <button type="button" class="filter-btn" data-filter-btn="robotics" aria-pressed="false">Robotics / Control</button>
+          <button type="button" class="filter-btn" data-filter-btn="tools" aria-pressed="false">Tools / Apps</button>
+          <button type="button" class="filter-btn" data-filter-btn="education" aria-pressed="false">Education / Materials</button>
+          <span class="filter-count" data-filter-count aria-live="polite">9 件表示中</span>
+        </div>
+
+        <div class="project-grid">
+          <!--
+            プロジェクト追加テンプレート:
+            以下の <article> をコピーして、data-category / カテゴリタグ / タイトル / 概要 / タグ / URL を書き換えてください。
+            data-category の値: cad-cam / robotics / tools / education
+            公開サイトがないリポジトリの場合は、フッターを「GitHub を開く」ボタン 1 つだけにしてください。
+
+            <article class="project-card" data-project-card data-category="cad-cam">
+              <header>
+                <span class="category-pill">CAD / CAM</span>
+                <h3><a href="https://altairu.github.io/REPO_NAME/" target="_blank" rel="noopener noreferrer">REPO_NAME</a></h3>
+              </header>
+              <p>プロジェクトの概要を 1 から 2 行で記載します。</p>
+              <ul class="tag-list">
+                <li>Rust</li>
+                <li>License</li>
+              </ul>
+              <footer>
+                <a class="btn btn-primary btn-sm" href="https://altairu.github.io/REPO_NAME/" target="_blank" rel="noopener noreferrer">サイトを開く<span class="visually-hidden">（REPO_NAME）</span></a>
+                <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/REPO_NAME" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（REPO_NAME のリポジトリ）</span></a>
+              </footer>
+            </article>
+          -->
+
+          <article class="project-card" data-project-card data-category="cad-cam">
+            <header>
+              <span class="category-pill teal">CAD / CAM</span>
+              <h3><a href="https://altairu.github.io/AltairCAM/" target="_blank" rel="noopener noreferrer">AltairCAM</a></h3>
+            </header>
+            <p>KiCad などのガーバー・ドリルデータから CNC 基板切削用の G コードを生成する、無料・オープンソースの Rust 製 CAM ソフトウェアです。</p>
+            <ul class="tag-list">
+              <li>Rust</li>
+              <li>PCB CNC</li>
+              <li>CLI / MCP</li>
+              <li>GPL-3.0</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/AltairCAM/" target="_blank" rel="noopener noreferrer">サイトを開く<span class="visually-hidden">（AltairCAM）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/AltairCAM" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（AltairCAM のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="cad-cam">
+            <header>
+              <span class="category-pill teal">CAD / CAM</span>
+              <h3><a href="https://github.com/Altairu/ReadKiCad" target="_blank" rel="noopener noreferrer">ReadKiCad</a></h3>
+            </header>
+            <p>KiCad のガーバーデータと Excellon ドリルファイルを NCVC へ取り込むための Rust 製アドインです。</p>
+            <ul class="tag-list">
+              <li>Rust</li>
+              <li>KiCad</li>
+              <li>NCVC</li>
+              <li>MIT</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://github.com/Altairu/ReadKiCad" target="_blank" rel="noopener noreferrer">GitHub を開く<span class="visually-hidden">（ReadKiCad のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="education">
+            <header>
+              <span class="category-pill">Education / Materials</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/" target="_blank" rel="noopener noreferrer">sken_training_materials</a></h3>
+            </header>
+            <p>創造技術研究会 (Sken) 向けの技術・講習教材サイト。回路設計、マイコン、ROS 2、CNC 加工、機械設計の資料を体系的に収録しています。</p>
+            <ul class="tag-list">
+              <li>MkDocs</li>
+              <li>Circuit</li>
+              <li>ROS 2</li>
+              <li>CNC</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/" target="_blank" rel="noopener noreferrer">サイトを開く<span class="visually-hidden">（sken_training_materials）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/sken_training_materials" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（sken_training_materials のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="robotics">
+            <header>
+              <span class="category-pill">Robotics / Control</span>
+              <h3><a href="https://github.com/Altairu/Altair_module_system" target="_blank" rel="noopener noreferrer">Altair_module_system</a></h3>
+            </header>
+            <p>STM32F446 と CAN バス (1 Mbps) で統一したロボット向けアクチュエータ制御モジュール群。MDD (4ch DC モーター) / サーボ (6ch) / 電磁弁 (12ch) のファームウェアと通信仕様を収録しています。</p>
+            <ul class="tag-list">
+              <li>STM32F446</li>
+              <li>CAN 1Mbps</li>
+              <li>Firmware</li>
+              <li>C / C++</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://github.com/Altairu/Altair_module_system" target="_blank" rel="noopener noreferrer">GitHub を開く<span class="visually-hidden">（Altair_module_system のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="robotics">
+            <header>
+              <span class="category-pill">Robotics / Control</span>
+              <h3><a href="https://altairu.github.io/Altair_module_system_control/" target="_blank" rel="noopener noreferrer">Altair_module_system_control</a></h3>
+            </header>
+            <p>ロボット制御・モジュールシステムに関する統合制御アプリおよびドキュメント。Rust / Tauri v2 と Ethernet-CAN による高速制御に対応します。</p>
+            <ul class="tag-list">
+              <li>Rust</li>
+              <li>Tauri v2</li>
+              <li>CAN</li>
+              <li>MIT</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/Altair_module_system_control/" target="_blank" rel="noopener noreferrer">サイトを開く<span class="visually-hidden">（Altair_module_system_control）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/Altair_module_system_control" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（Altair_module_system_control のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="robotics">
+            <header>
+              <span class="category-pill">Robotics / Control</span>
+              <h3><a href="https://github.com/Altairu/altair_framework" target="_blank" rel="noopener noreferrer">altair_framework</a></h3>
+            </header>
+            <p>Altair Module System を ROS 2 とブラウザ (WebUI) から一括制御・管理する統合パッケージ。プラグイン式モジュール管理、足回り逆運動学、仮想 CAN シミュレータ、Python / Blockly 実行に対応します。</p>
+            <ul class="tag-list">
+              <li>ROS 2</li>
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>CAN</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://github.com/Altairu/altair_framework" target="_blank" rel="noopener noreferrer">GitHub を開く<span class="visually-hidden">（altair_framework のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="robotics">
+            <header>
+              <span class="category-pill">Robotics / Control</span>
+              <h3><a href="https://github.com/Altairu/Altair_library" target="_blank" rel="noopener noreferrer">Altair_library</a></h3>
+            </header>
+            <p>PlatformIO (mbed / Arduino) と STM32CubeIDE に対応したマイコン制御向けライブラリ集。ロボコンの組み込み開発で使う共通処理をまとめています。</p>
+            <ul class="tag-list">
+              <li>C++</li>
+              <li>STM32</li>
+              <li>PlatformIO</li>
+              <li>Embedded</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://github.com/Altairu/Altair_library" target="_blank" rel="noopener noreferrer">GitHub を開く<span class="visually-hidden">（Altair_library のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="tools">
+            <header>
+              <span class="category-pill">Tools / Apps</span>
+              <h3><a href="https://github.com/Altairu/antigravity-commit-message" target="_blank" rel="noopener noreferrer">antigravity-commit-message</a></h3>
+            </header>
+            <p>Antigravity IDE や VS Code で、GitHub Copilot CLI や OpenAI 互換 API を使って高精度な Git コミットメッセージを生成する拡張機能です。</p>
+            <ul class="tag-list">
+              <li>TypeScript</li>
+              <li>VS Code</li>
+              <li>Antigravity</li>
+              <li>Open VSX</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://marketplace.visualstudio.com/items?itemName=Altairu.copilot-cli-commit-message" target="_blank" rel="noopener noreferrer">VS Marketplace<span class="visually-hidden">（antigravity-commit-message）</span></a>
+              <a class="btn btn-primary btn-sm" href="https://open-vsx.org/extension/Altairu/copilot-cli-commit-message" target="_blank" rel="noopener noreferrer">Open VSX<span class="visually-hidden">（antigravity-commit-message）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/antigravity-commit-message" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（antigravity-commit-message のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-card data-category="tools">
+            <header>
+              <span class="category-pill">Tools / Apps</span>
+              <h3><a href="https://github.com/Altairu/Altairbrowser" target="_blank" rel="noopener noreferrer">Altairbrowser</a></h3>
+            </header>
+            <p>ローカルホストや LAN 内端末への接続に特化した Android 向け自作ブラウザアプリ。ホストとポート入力、接続履歴、全画面 WebView、自動更新に対応します。</p>
+            <ul class="tag-list">
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+              <li>Android</li>
+              <li>Apache-2.0</li>
+            </ul>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://github.com/Altairu/Altairbrowser" target="_blank" rel="noopener noreferrer">GitHub を開く<span class="visually-hidden">（Altairbrowser のリポジトリ）</span></a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 外部リンクセクション -->
+    <section class="section" id="links">
+      <div class="container">
+        <div class="section-head">
+          <h2>外部リンク</h2>
+          <p>ソースコード、開発ログ、技術記事は以下の各プラットフォームで発信しています。</p>
+        </div>
+
+        <div class="links-grid">
+          <a class="link-card-anchor" href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer">
+            <article class="link-card">
+              <h3>
+                <span>GitHub</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </h3>
+              <span class="link-handle">@Altairu</span>
+              <p>公開リポジトリやリリースバイナリを管理しています。</p>
+            </article>
+          </a>
+
+          <a class="link-card-anchor" href="https://x.com/Flying___eagle" target="_blank" rel="noopener noreferrer">
+            <article class="link-card">
+              <h3>
+                <span>X</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </h3>
+              <span class="link-handle">@Flying___eagle</span>
+              <p>日々の開発進捗やものづくりに関する発信をしています。</p>
+            </article>
+          </a>
+
+          <a class="link-card-anchor" href="https://note.com/altair_123" target="_blank" rel="noopener noreferrer">
+            <article class="link-card">
+              <h3>
+                <span>note</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </h3>
+              <span class="link-handle">altair_123</span>
+              <p>活動記録や制作プロセスの振り返りを書いています。</p>
+            </article>
+          </a>
+
+          <a class="link-card-anchor" href="https://qiita.com/_Altair_" target="_blank" rel="noopener noreferrer">
+            <article class="link-card">
+              <h3>
+                <span>Qiita</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </h3>
+              <span class="link-handle">@_Altair_</span>
+              <p>AltairCAM や制御技術などの解説記事を投稿しています。</p>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Altair</p>
+      <ul class="footer-links">
+        <li><a href="#projects">プロジェクト</a></li>
+        <li><a href="circuits.html">回路モジュール</a></li>
+        <li><a href="https://github.com/Altairu" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://x.com/Flying___eagle" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://note.com/altair_123" target="_blank" rel="noopener noreferrer">note</a></li>
+        <li><a href="https://qiita.com/_Altair_" target="_blank" rel="noopener noreferrer">Qiita</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
