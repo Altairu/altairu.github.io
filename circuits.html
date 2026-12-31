@@ -7,7 +7,7 @@
   <title>回路モジュール一覧 | Altair</title>
   <meta name="description" content="ロボット制御向けに設計した Altair 新世代回路モジュール基板群（モータードライバ / MDD / サーボ / 電磁弁 / 電源基板）の仕様と資料一覧です。">
   <meta property="og:title" content="回路モジュール一覧 | Altair">
-  <meta property="og:description" content="Altair 新世代回路モジュール 9 基板の仕様・回路資料・GitHub リポジトリをまとめています。">
+  <meta property="og:description" content="Altair 回路モジュール基板群の仕様・回路資料・GitHub リポジトリをまとめています。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://altairu.github.io/circuits.html">
   <meta property="og:image" content="https://altairu.github.io/assets/media/circuits/altair-md-v9.webp">
@@ -78,7 +78,7 @@
     <section class="section section-subtle" id="modules">
       <div class="container">
         <div class="section-head">
-          <h2>新モジュール基板</h2>
+          <h2>回路モジュール基板</h2>
           <p>種別ボタンで表示する基板を絞り込めます。各カードのボタンから詳細ドキュメントとリポジトリへ移動できます。</p>
         </div>
 
@@ -89,7 +89,7 @@
           <button type="button" class="filter-btn" data-filter-btn="servo" aria-pressed="false">Servo</button>
           <button type="button" class="filter-btn" data-filter-btn="solenoid" aria-pressed="false">Solenoid</button>
           <button type="button" class="filter-btn" data-filter-btn="power" aria-pressed="false">Power</button>
-          <span class="filter-count" data-filter-count aria-live="polite">9 件表示中</span>
+          <span class="filter-count" data-filter-count aria-live="polite">10 件表示中</span>
         </div>
 
         <div class="project-grid">
@@ -149,6 +149,25 @@
             <footer>
               <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%96%B0%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V8/AltairMD_V8/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（AltairMD_V8）</span></a>
               <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/ALTAIR_MD_V8" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（AltairMD_V8 のリポジトリ）</span></a>
+            </footer>
+          </article>
+
+          <article class="project-card circuit-card" data-project-card data-category="md">
+            <img src="assets/media/circuits/altair-md-v7.webp" alt="AltairMD_V7 基板" width="960" height="640" loading="lazy">
+            <header>
+              <span class="category-pill">Motor Driver</span>
+              <h3><a href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%97%A7%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V7/AltairMD_V7/" target="_blank" rel="noopener noreferrer">AltairMD_V7</a></h3>
+            </header>
+            <p>RSJ400N10 MOSFET、IR2302 ゲートドライバ、TLP152 フォトカプラで構成した絶縁型 H ブリッジモータードライバです。10V–30V 系で最大 40A に対応します。</p>
+            <dl class="spec-list">
+              <div><dt>パワー素子</dt><dd>RSJ400N10 + IR2302</dd></div>
+              <div><dt>駆動電圧</dt><dd>DC 10V–30V</dd></div>
+              <div><dt>出力電流</dt><dd>最大 40A</dd></div>
+              <div><dt>制御入力</dt><dd>Ps1・Ps2・SDs (TLP152 絶縁)</dd></div>
+            </dl>
+            <footer>
+              <a class="btn btn-primary btn-sm" href="https://altairu.github.io/sken_training_materials/training_materials/%E8%AC%9B%E7%BF%92%E8%B3%87%E6%96%99/%E5%9B%9E%E8%B7%AF/%E6%97%A7%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB/AltairMD_V7/AltairMD_V7/" target="_blank" rel="noopener noreferrer">詳細資料<span class="visually-hidden">（AltairMD_V7）</span></a>
+              <a class="btn btn-secondary btn-sm" href="https://github.com/Altairu/AltairMD_V7" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden">（AltairMD_V7 のリポジトリ）</span></a>
             </footer>
           </article>
 
