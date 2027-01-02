@@ -842,6 +842,21 @@ h3 {
   overflow: hidden;
 }
 
+/* 同一行内のカードで見出し・説明・仕様枠・フッターの位置を揃える */
+@supports (grid-template-rows: subgrid) {
+  .circuit-grid {
+    column-gap: 1.25rem;
+    row-gap: 0;
+  }
+
+  .circuit-card {
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    row-gap: 0.75rem;
+    margin-block-end: 1.25rem;
+  }
+}
+
 .circuit-card > img {
   display: block;
   inline-size: 100%;
@@ -863,6 +878,7 @@ h3 {
 }
 
 .circuit-card > footer {
+  align-items: center;
   padding-block-end: 1.25rem;
 }
 
@@ -870,6 +886,7 @@ h3 {
 .spec-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
   gap: 0.55rem 0.75rem;
   margin: 0;
   padding-block-start: 0.65rem;
